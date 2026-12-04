@@ -1,0 +1,3 @@
+# This folder sits inside Apache's web root. The app is served by Next.js
+# (npm run dev / npm start), so Apache must never serve any of these files.
+Require all denied
